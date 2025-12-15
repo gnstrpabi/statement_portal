@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+uploads/
+temp_zips/
+stockist_master.xlsx
