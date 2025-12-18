@@ -25,15 +25,15 @@ os.makedirs(TEMP_ZIP_ROOT, exist_ok=True)
 
 # ---------------------------- ADMIN USERS ----------------------------
 ADMIN_USERS = {
-    "admin@linuxlabs.com": {"password": "admin123", "division": "ALL", "role": "main"},
-    "download.admin@linuxlabs.com": {"password": "download123", "division": "ALL", "role": "download"},
-    "imperia.admin@linuxlabs.com": {"password": "imperia123", "division": "IMPERIA", "role": "division"},
-    "infina.admin@linuxlabs.com": {"password": "infina123", "division": "INFINA", "role": "division"},
-    "integra.admin@linuxlabs.com": {"password": "integra123", "division": "INTEGRA", "role": "division"},
-    "dermanex.admin@linuxlabs.com": {"password": "dermanex123", "division": "DERMANEX", "role": "division"},
-    "dermascience.admin@linuxlabs.com": {"password": "dermascience123", "division": "DERMASCIENCE", "role": "division"},
-    "nutrimax.admin@linuxlabs.com": {"password": "nutrimax123", "division": "NUTRIMAX", "role": "division"},
-    "meta.admin@linuxlabs.com": {"password": "meta123", "division": "META", "role": "division"},
+    "admin@linuxlabs.com": {"password": "ad23", "division": "ALL", "role": "main"},
+    "download.admin@linuxlabs.com": {"password": "do23", "division": "ALL", "role": "download"},
+    "imperia.admin@linuxlabs.com": {"password": "imp23", "division": "IMPERIA", "role": "division"},
+    "infina.admin@linuxlabs.com": {"password": "inf23", "division": "INFINA", "role": "division"},
+    "integra.admin@linuxlabs.com": {"password": "int23", "division": "INTEGRA", "role": "division"},
+    "dermanex.admin@linuxlabs.com": {"password": "der23", "division": "DERMANEX", "role": "division"},
+    "dermascience.admin@linuxlabs.com": {"password": "dermas23", "division": "DERMASCIENCE", "role": "division"},
+    "nutrimax.admin@linuxlabs.com": {"password": "nut23", "division": "NUTRIMAX", "role": "division"},
+    "meta.admin@linuxlabs.com": {"password": "me23", "division": "META", "role": "division"},
 }
 
 # ----------------------------- UTILITIES -----------------------------
